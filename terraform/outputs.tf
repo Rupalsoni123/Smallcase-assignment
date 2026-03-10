@@ -1,7 +1,6 @@
 # Root Terraform Outputs
 # Export important resource information for external use
 
-# Networking Outputs
 output "vpc_id" {
   description = "ID of the VPC"
   value       = module.networking.vpc_id
